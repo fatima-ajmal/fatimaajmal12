@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Fatima Ajmal</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+  :root{
+    --blue:#003D80;
+    --green:#00A651;
+    --light-green:#D9F5DF;
+    --card:#E8FFF0;
+  }
+
+  body{
+    margin:0;
+    font-family:"Poppins",sans-serif;
+    background:#F3F8F4;
+    color:#1A1F2B;
+  }
+
+  /* ===== BLUE NAV ===== */
+  nav{
+    text-align:center;
+    padding:20px 0;
+  }
+  nav a{
+    text-decoration:none;
+    padding:10px 20px;
+    background:var(--blue);
+    color:#fff;
+    margin:0 10px;
+    border-radius:6px;
+    display:inline-block;
+    transition:0.25s ease;
+  }
+  nav a:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 12px var(--blue);
+  }
+
+  .container{
+    width:88%;
+    margin:30px auto;
+  }
+
+  /* ===== GREEN CARDS ===== */
+  .section{
+    background:var(--light-green);
+    border-left:6px solid var(--green);
+    padding:22px;
+    border-radius:14px;
+    margin-bottom:28px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+    transition:0.25s ease;
+  }
+  .section:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 18px var(--green);
+  }
+
+  h2{
+    margin:0 0 12px;
+    color:var(--blue);
+  }
+
+  /* ===== PROJECT CARDS ===== */
+  .project-card{
+    display:flex;
+    gap:20px;
+    background:#fff;
+    border-radius:12px;
+    padding:16px;
+    border:2px solid var(--green);
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    transition:0.25s;
+  }
+  .project-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 16px var(--green);
+  }
+
+  .project-media img{
+    width:260px;
+    border-radius:8px;
+    border:3px solid var(--blue);
+  }
+
+  .project-title{
+    font-size:20px;
+    font-weight:700;
+    color:var(--blue);
+  }
+
+  /* LIST BOX (Experience + Skills) */
+  .list-box{
+    background:#fff;
+    padding:18px;
+    border-radius:12px;
+    border-left:5px solid var(--blue);
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    margin-top:15px;
+  }
+  .list-box h3{
+    margin:0 0 10px;
+    color:var(--blue);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">About Us</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact Us</a>
+</nav>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <div class="project-media">
+        <img src="brouchere.jpeg" alt="">
+      </div>
+      <div>
+        <h3 class="project-title">Business Portfolio</h3>
+        <p>Clean printed-style portfolio flyer designed in Canva.</p>
+      </div>
+    </div>
+
+    <br>
+
+    <div class="project-card">
+      <div class="project-media">
+        <img src="poster.jpeg" alt="">
+      </div>
+      <div>
+        <h3 class="project-title">Canva Poster</h3>
+        <p>Poster design focused on typography and layout.</p>
+      </div>
+    </div>
+
+    <br>
+
+    <div class="project-card">
+      <div class="project-media">
+        <img src="game.jpeg" alt="">
+      </div>
+      <div>
+        <h3 class="project-title">Scratch Game</h3>
+        <p>A simple interactive game built in Scratch.</p>
+      </div>
+    </div>
+
+    <!-- ⭐ WORK EXPERIENCE SECTION -->
+    <div class="list-box">
+      <h3>Work Experience</h3>
+      <ul>
+        <li>Graphic Designer – Canva-based branding & posters</li>
+        <li>Scratch Developer – Created simple interactive games</li>
+        <li>Freelance Visual Content Creator – Designing posters, flyers & social content</li>
+      </ul>
+    </div>
+
+    <!-- ⭐ SKILLS SECTION -->
+    <div class="list-box">
+      <h3>Skills</h3>
+      <ul>
+        <li>Graphic Designing (Canva)</li>
+        <li>Poster & Flyer Designing</li>
+        <li>Scratch Game Development</li>
+        <li>Basic Layout & Visual Editing</li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

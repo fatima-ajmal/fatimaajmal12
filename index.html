@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About Us | Fatima Ajmal</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<style>
+  /* ======= GLOBAL ======= */
+  body{
+    margin:0;
+    font-family:"Poppins",sans-serif;
+    background:#F3F8F4; /* soft green tint */
+    color:#1A1F2B;
+  }
+  .container{
+    width:85%;
+    margin:auto;
+    padding:40px 0;
+  }
+
+  /* ======= BLUE NAVBAR ======= */
+  .tabs{
+    margin-bottom:25px;
+    padding:20px 0;
+    text-align:left;
+  }
+  .tabs a{
+    text-decoration:none;
+    padding:10px 18px;
+    margin-right:12px;
+    border-radius:6px;
+    background:#003D80;       /* BLUE */
+    color:#FFFFFF;
+    font-weight:600;
+    display:inline-block;
+    transition:0.25s ease;
+  }
+  .tabs a:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 10px #003D80;
+  }
+
+  /* ======= GREEN CARD ======= */
+  .intro{
+    background:#D9F5DF;    /* soft green */
+    padding:40px;
+    border-radius:15px;
+    display:flex;
+    gap:50px;
+    align-items:center;
+    flex-wrap:wrap;
+    transition:0.25s ease;
+    border:3px solid #00A651; /* Green border */
+    box-shadow:0 6px 22px rgba(0,0,0,0.15);
+  }
+  .intro:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 20px #00A651;
+  }
+
+  .intro img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #00A651;
+    transition:0.25s ease;
+  }
+  .intro img:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 18px #00A651;
+  }
+
+  h1{
+    margin:0 0 10px 0;
+    font-size:36px;
+    color:#003D80;
+  }
+  p{
+    margin:0;
+    font-size:17px;
+    line-height:1.6;
+    color:#1A1F2B;
+  }
+
+  @media(max-width:720px){
+    .intro img{ width:200px; height:200px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="tabs">
+      <a href="index.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="intro">
+      <img src="my photo.png.png" alt="Fatima Ajmal" />
+      <div>
+        <h1>Fatima Ajmal</h1>
+        <p>Hello! I'm Fatima Ajmal, a student at Kinnaird College for Women University in the Department of Computer Science.  
+        I love learning, being creative, and improving my web development skills. I enjoy designing clean and modern websites using HTML & CSS.</p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
